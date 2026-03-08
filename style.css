@@ -1,0 +1,296 @@
+
+
+.container {
+  max-width: 1000px; 
+  margin: 0 auto;    
+  padding: 0 20px;  
+  text-align: left;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo img {
+  width: 120px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+
+.fv {
+  height: 200vh;
+  background-image: url("images/WebFV.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+  body {
+  font-family: sans-serif;
+  margin: 0;
+  line-height: 1.7;
+  background-color: #fff;
+}
+
+
+.header {
+  text-align: center;
+  padding-bottom: 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #f49639;
+  color: #fff;
+  padding: 18px 40px;  
+  margin-top: 20px;
+  text-decoration: none;
+  border-radius: 40px; 
+  font-size: 20px;     
+  font-weight: bold;
+}
+
+.btn-center {
+  text-align: center; 
+}
+
+.btn:hover {
+  background: #fcac61;
+}
+
+
+section {
+  text-align: left;
+  padding: 60px 20px;
+}
+
+h2 {
+  text-align: left;
+  margin-bottom: 0;
+}
+
+
+img { 
+  max-width: 100%; 
+  height: auto; 
+}
+
+.two-column {
+  display: flex;
+  gap: 80px;
+  margin-left: -90px;
+}
+
+.left {
+  width: 50%;
+}
+
+.right {
+  width: 50%;
+}
+
+.left img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.lesson-title {
+  background-color: #2d4c57;
+  color: white;
+  text-align: center;
+  padding: 0;   
+  
+font-size: 18px;
+  font-weight: bold;
+  border-radius: 4px;
+  margin: 0 !important;
+}
+
+.lesson-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+}
+
+.lesson-list li {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.lesson-list span {
+  font-size: 28px;
+  font-weight: bold;
+  color: #9cc;
+  min-width: 30px;
+}
+
+.note {
+  font-size: 12px;
+  color: #666;
+  margin-top: 20px;
+}
+
+
+.support-area {
+  display: flex;
+  gap: 10px;
+}
+
+.support-left {
+  width: 60%;
+}
+.support-right {
+  width: 40%;
+}
+
+.grid-table {
+  display: grid;
+  grid-template-columns: 30% 70%; 
+  gap: 1px 10px; 
+}
+
+.grid-table > div {
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card {
+  text-align: center;
+}
+
+.card img {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.container img {
+  display: block;
+  margin: 0 auto;
+}
+
+
+footer {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+}
+
+.footer-links a {
+  color: #f49639;      
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.footer-links a:hover {
+  opacity: 0.7; 
+}
+
+.recommend {
+  padding: 80px 0;
+}
+
+.recommend .container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.recommend-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.recommend-images img {
+  max-width: 300px; 
+  width: auto;
+  height: 100%;
+}
+
+
+.voice-list {
+  max-width: 1000px;
+  margin: 0 auto;         
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+
+.teacher {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.teacher-item {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.teacher-item img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.teacher-text h3 {
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+.teacher-text .label {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.teacher-text ul {
+  padding-left: 20px;
+  margin: 5px 0;
+}
+
+.teacher-text li {
+  line-height: 1.8;
+}
