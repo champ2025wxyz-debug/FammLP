@@ -1,20 +1,46 @@
-
-
-.container {
-  max-width: 1000px; 
-  margin: 0 auto;    
-  padding: 0 20px;  
-  text-align: left;
+/* =========================
+   共通
+========================= */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  line-height: 1.7;
+  background-color: #fff;
 }
 
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================
+   ヘッダー
+========================= */
 .header {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  position: relative;
+}
+
+#logo {
+  margin: 0;
 }
 
 #logo img {
   width: 120px;
+  display: block;
+}
+
+.nav {
+  margin-left: auto;
 }
 
 .menu {
@@ -31,51 +57,69 @@
   font-size: 14px;
 }
 
+/* チェックボックス非表示 */
+.menu-toggle {
+  display: none;
+}
 
+/* ハンバーガーはPCでは非表示 */
+.hamburger {
+  display: none;
+  width: 32px;
+  height: 24px;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: #333;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* =========================
+   FV
+========================= */
 .fv {
-  height: 200vh;
-  background-image: url("images/WebFV.png");
-  background-size: contain;
-  background-position: center;
-  background-repeat: no-repeat;
+  width: 100%;
 }
 
-
-
-  body {
-  font-family: sans-serif;
-  margin: 0;
-  line-height: 1.7;
-  background-color: #fff;
+.fv img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-
-.header {
-  text-align: center;
-  padding-bottom: 0;
-}
-
+/* =========================
+   ボタン
+========================= */
 .btn {
   display: inline-block;
   background: #f49639;
   color: #fff;
-  padding: 18px 40px;  
+  padding: 18px 40px;
   margin-top: 20px;
   text-decoration: none;
-  border-radius: 40px; 
-  font-size: 20px;     
+  border-radius: 40px;
+  font-size: 20px;
   font-weight: bold;
 }
 
 .btn-center {
-  text-align: center; 
+  text-align: center;
 }
 
 .btn:hover {
   background: #fcac61;
 }
 
-
+/* =========================
+   セクション共通
+========================= */
 section {
   text-align: left;
   padding: 60px 20px;
@@ -86,39 +130,33 @@ h2 {
   margin-bottom: 0;
 }
 
-
-img { 
-  max-width: 100%; 
-  height: auto; 
-}
-
+/* =========================
+   2カラム
+========================= */
 .two-column {
   display: flex;
-  gap: 80px;
-  margin-left: -90px;
+  gap: 40px;
+  margin-left: 0;
 }
 
-.left {
-  width: 50%;
-}
-
+.left,
 .right {
   width: 50%;
 }
 
 .left img {
-  max-width: 100%;
-  height: auto;
   margin-top: 20px;
 }
 
+/* =========================
+   LESSON
+========================= */
 .lesson-title {
   background-color: #2d4c57;
   color: white;
   text-align: center;
-  padding: 0;   
-  
-font-size: 18px;
+  padding: 0;
+  font-size: 18px;
   font-weight: bold;
   border-radius: 4px;
   margin: 0 !important;
@@ -133,7 +171,7 @@ font-size: 18px;
 .lesson-list li {
   display: flex;
   align-items: center;
-  gap: 0px;
+  gap: 0;
   padding: 15px 0;
   border-bottom: 1px solid #ddd;
   font-size: 15px;
@@ -152,30 +190,32 @@ font-size: 18px;
   margin-top: 20px;
 }
 
-
+/* =========================
+   サポート
+========================= */
 .support-area {
   display: flex;
-  gap: 10px;
+  gap: 30px;
 }
 
 .support-left {
   width: 60%;
 }
+
 .support-right {
   width: 40%;
 }
 
 .grid-table {
   display: grid;
-  grid-template-columns: 30% 70%; 
-  gap: 1px 10px; 
+  grid-template-columns: 30% 70%;
+  gap: 1px 10px;
 }
 
 .grid-table > div {
   padding: 8px 0;
   font-size: 16px;
 }
-
 
 .support-grid {
   display: grid;
@@ -193,33 +233,9 @@ font-size: 18px;
   margin-bottom: 15px;
 }
 
-.container img {
-  display: block;
-  margin: 0 auto;
-}
-
-
-footer {
-  padding: 40px 0;
-  text-align: center;
-}
-
-.footer-links {
-  display: flex;
-  justify-content: center;
-  gap: 40px; 
-}
-
-.footer-links a {
-  color: #f49639;      
-  text-decoration: none;
-  font-size: 18px;
-}
-
-.footer-links a:hover {
-  opacity: 0.7; 
-}
-
+/* =========================
+   おすすめ
+========================= */
 .recommend {
   padding: 80px 0;
 }
@@ -237,21 +253,25 @@ footer {
 }
 
 .recommend-images img {
-  max-width: 300px; 
-  width: auto;
-  height: 100%;
+  max-width: 300px;
+  width: 100%;
+  height: auto;
 }
 
-
+/* =========================
+   受講生の声
+========================= */
 .voice-list {
   max-width: 1000px;
-  margin: 0 auto;         
+  margin: 0 auto;
   display: flex;
   gap: 40px;
   justify-content: center;
 }
 
-
+/* =========================
+   講師紹介
+========================= */
 .teacher {
   max-width: 1000px;
   margin: 0 auto;
@@ -294,3 +314,192 @@ footer {
 .teacher-text li {
   line-height: 1.8;
 }
+
+/* =========================
+   フッター
+========================= */
+footer {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #f49639;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+/* =========================
+   スマホ
+========================= */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .header {
+    padding: 16px 0;
+  }
+
+  #logo img {
+    width: 100px;
+  }
+
+  .hamburger {
+    display: flex;
+    z-index: 1001;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    width: 220px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    padding: 16px;
+    margin-left: 0;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+  }
+
+  .menu a {
+    display: block;
+    font-size: 16px;
+  }
+
+  .menu-toggle:checked + .hamburger + .nav {
+    display: block;
+  }
+
+  .menu-toggle:checked + .hamburger span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .menu-toggle:checked + .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle:checked + .hamburger span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+
+  section {
+    padding: 40px 16px;
+  }
+
+  h2 {
+    font-size: 28px;
+    line-height: 1.4;
+  }
+
+  .two-column {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .support-area {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .support-left,
+  .support-right {
+    width: 100%;
+  }
+
+  .support-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+ .grid-table {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 28px 24px;
+  align-items: center;
+}
+
+.grid-table > div {
+  padding: 0;
+}
+
+.grid-table img {
+  width: 110px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.grid-table h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.grid-table p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+  .teacher-item {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .teacher-item img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .voice-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .recommend-images {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .recommend-images img {
+    max-width: 320px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn {
+    font-size: 18px;
+    padding: 16px 32px;
+  }
+}
+
+
